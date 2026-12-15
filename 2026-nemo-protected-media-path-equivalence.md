@@ -62,4 +62,4 @@ Fixed upstream in commit 317a27bc2e (branch 8.3.0.dev). Users should upgrade to 
 - 2026-12-04: reported privately to the maintainer through GitHub Security Advisory GHSA-767v-grwp-9whp.
 - 2026-12-04: fix committed upstream (317a27bc2e).
 - 2026-12-04: the maintainer closed the advisory as fixed without publishing it, so no CVE was requested through GitHub.
-- 2026-12-15: advisory published.
+- 2026-12-15: advisory published and CVE requested from VulDB.

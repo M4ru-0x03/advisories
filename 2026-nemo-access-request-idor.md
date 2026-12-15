@@ -54,4 +54,4 @@ Fixed upstream in commit 8eadb220ea (branch 8.3.0.dev). Users should upgrade to 
 - 2026-12-04: reported privately to the maintainer through GitHub Security Advisory GHSA-j277-fcx4-qq4h.
 - 2026-12-05: fix committed upstream (8eadb220ea).
 - 2026-12-05: the maintainer closed the advisory as fixed without publishing it, so no CVE was requested through GitHub.
-- 2026-12-15: advisory published.
+- 2026-12-15: advisory published and CVE requested from VulDB.

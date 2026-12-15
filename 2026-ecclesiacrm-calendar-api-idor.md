@@ -63,4 +63,4 @@ Fixed upstream in commit dc302157e4c45546dc419fc3e61907b2623370f4. Users should 
 - 2026-11-19: reported privately to the maintainer through GitHub Security Advisory GHSA-cxww-qr99-p35c.
 - 2026-11-27: fix committed upstream (dc302157e4).
 - 2026-12-10: the maintainer closed the advisory as fixed without publishing it, so no CVE was requested through GitHub.
-- 2026-12-15: advisory published.
+- 2026-12-15: advisory published and CVE requested from VulDB.

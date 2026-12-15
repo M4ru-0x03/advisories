@@ -69,4 +69,4 @@ Fixed upstream in commit 47418474f2 (branch 8.3.0.dev). Users should upgrade to 
 - 2026-12-04: reported privately to the maintainer through GitHub Security Advisory GHSA-r94r-79fx-6v9x.
 - 2026-12-05: fix committed upstream (47418474f2).
 - 2026-12-05: the maintainer closed the advisory as fixed without publishing it, so no CVE was requested through GitHub.
-- 2026-12-15: advisory published.
+- 2026-12-15: advisory published and CVE requested from VulDB.
