@@ -14,3 +14,6 @@ Vulnerabilities I found and reported to the affected projects. Each one was disc
 | 2026-12-15 | EcclesiaCRM | [Any user can share another user's calendar with themselves, read and edit its events, or delete it, through the calendar API](2026-ecclesiacrm-calendar-api-idor.md) | CWE-639 | 8.1 | commit dc30215 (no release yet) |
 | 2026-12-19 | openDCIM | [Upload endpoint lets any user with write access delete arbitrary files on the server](2026-opendcim-uploadifive-path-traversal-file-deletion.md) | CWE-22 | 6.5 | commit ecbd3a0 (no release yet) |
 | 2026-12-19 | openDCIM | [REST API lets any read-only user delete a device's power port and its connection](2026-opendcim-powerport-delete-missing-authorization.md) | CWE-862 | 5.4 | commit 718e6d6 (no release yet) |
+| 2026-12-21 | kodbox | [get_filesize() runs file names through the shell on 32-bit PHP builds](2026-kodbox-get-filesize-command-injection.md) | CWE-78 | 7.5 | not fixed |
+| 2026-12-21 | KodExplorer | [app/getUrlTitle fetches any URL for any logged-in user](2026-kodexplorer-geturltitle-ssrf.md) | CWE-918 | 4.3 | not fixed |
+| 2026-12-21 | KodExplorer | [get_filesize() runs file names through the shell on 32-bit PHP builds](2026-kodexplorer-get-filesize-command-injection.md) | CWE-78 | 7.5 | not fixed |
